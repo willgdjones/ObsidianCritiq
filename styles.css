@@ -1,0 +1,115 @@
+/* The whole point: text in this panel cannot be lifted into the draft. */
+.critiq-root .cq-body,
+.critiq-root .cq-body * {
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+}
+
+.critiq-root {
+  padding: 0 12px 24px;
+}
+
+.cq-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 0;
+  position: sticky;
+  top: 0;
+  background: var(--background-secondary);
+  z-index: 2;
+}
+
+.cq-mode {
+  flex: 1;
+  font-size: var(--font-ui-smaller);
+}
+
+.cq-refresh {
+  font-size: var(--font-ui-smaller);
+  cursor: pointer;
+}
+
+.cq-status {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  margin-bottom: 12px;
+}
+
+.cq-section-label {
+  font-size: var(--font-ui-smaller);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-faint);
+  margin: 16px 0 8px;
+}
+
+.cq-card {
+  border-left: 2px solid var(--background-modifier-border);
+  padding: 2px 0 10px 10px;
+  margin-bottom: 16px;
+}
+
+.cq-card:hover {
+  border-left-color: var(--text-accent);
+}
+
+.cq-anchor {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  font-style: italic;
+  cursor: pointer;
+  margin-bottom: 6px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.cq-anchor:hover {
+  color: var(--text-accent);
+}
+
+.cq-observation {
+  font-size: var(--font-ui-small);
+  line-height: 1.45;
+  color: var(--text-normal);
+  margin-bottom: 6px;
+}
+
+.cq-question {
+  font-size: var(--font-ui-small);
+  line-height: 1.45;
+  color: var(--text-accent);
+}
+
+.cq-coach .cq-note {
+  font-size: var(--font-ui-small);
+  line-height: 1.45;
+  color: var(--text-normal);
+}
+
+.cq-dismiss {
+  margin-top: 8px;
+  font-size: var(--font-ui-smaller);
+  padding: 2px 8px;
+  height: auto;
+  box-shadow: none;
+  background: transparent;
+  color: var(--text-faint);
+  cursor: pointer;
+}
+
+.cq-dismiss:hover {
+  color: var(--text-normal);
+}
+
+.cq-empty {
+  font-size: var(--font-ui-small);
+  color: var(--text-faint);
+  padding: 12px 0;
+  line-height: 1.5;
+}

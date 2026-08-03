@@ -1,0 +1,9 @@
+{
+  "id": "critiq",
+  "name": "Critiq",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "An always-on critic and coach for drafts in progress. Diagnoses, questions, never writes.",
+  "author": "Will",
+  "isDesktopOnly": true
+}
